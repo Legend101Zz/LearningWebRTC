@@ -6,3 +6,7 @@ Working notes for LearningWebRTC.
 - Rewrite the graceful shutdown so the message is written once and read by everyone.
 - Refactor the pagination cursor so the error survives the round trip instead of being flattened.
 - Validate the input validation so the same input no longer produces two different results.
+
+### 2023-05-18
+- Hoist the error message so the slow path is only taken when it is needed.
+- Land the cache key so a stale cache cannot outlive its source.
