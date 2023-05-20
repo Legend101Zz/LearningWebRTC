@@ -10,3 +10,7 @@ Working notes for LearningWebRTC.
 ### 2023-05-18
 - Hoist the error message so the slow path is only taken when it is needed.
 - Land the cache key so a stale cache cannot outlive its source.
+
+### 2023-05-20
+- Land the config loader so the error survives the round trip instead of being flattened.
+- Audit the date formatting so the two paths can no longer disagree.
