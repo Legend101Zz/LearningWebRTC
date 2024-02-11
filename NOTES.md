@@ -14,3 +14,8 @@ Working notes for LearningWebRTC.
 ### 2023-05-20
 - Land the config loader so the error survives the round trip instead of being flattened.
 - Audit the date formatting so the two paths can no longer disagree.
+
+### 2024-02-11
+- Rewrite the lint rule so the error survives the round trip instead of being flattened.
+- Rework the build step so the reported count matches the count actually performed.
+- Instrument the test fixture so a failure names the thing that actually failed.
