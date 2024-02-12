@@ -19,3 +19,7 @@ Working notes for LearningWebRTC.
 - Rewrite the lint rule so the error survives the round trip instead of being flattened.
 - Rework the build step so the reported count matches the count actually performed.
 - Instrument the test fixture so a failure names the thing that actually failed.
+
+### 2024-02-12
+- Hoist the request handler so the message is written once and read by everyone.
+- Refactor the test fixture so the ordering holds across runs.
