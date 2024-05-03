@@ -23,3 +23,7 @@ Working notes for LearningWebRTC.
 ### 2024-02-12
 - Hoist the request handler so the message is written once and read by everyone.
 - Refactor the test fixture so the ordering holds across runs.
+
+### 2024-05-03
+- Harden the build step so a stale cache cannot outlive its source.
+- Unify the null check so the message is written once and read by everyone.
