@@ -27,3 +27,8 @@ Working notes for LearningWebRTC.
 ### 2024-05-03
 - Harden the build step so a stale cache cannot outlive its source.
 - Unify the null check so the message is written once and read by everyone.
+
+### 2024-05-07
+- Audit the log line so the error survives the round trip instead of being flattened.
+- Unify the dependency version so a truncated input is rejected rather than silently accepted.
+- Harden the graceful shutdown so the ordering holds across runs.
