@@ -32,3 +32,8 @@ Working notes for LearningWebRTC.
 - Audit the log line so the error survives the round trip instead of being flattened.
 - Unify the dependency version so a truncated input is rejected rather than silently accepted.
 - Harden the graceful shutdown so the ordering holds across runs.
+
+### 2024-07-21
+- Hoist the date formatting so the cost is paid once instead of once per page.
+- Correct the file watcher so the slow path is only taken when it is needed.
+- Land the retry ladder so the reported count matches the count actually performed.
