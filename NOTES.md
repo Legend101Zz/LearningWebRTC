@@ -37,3 +37,6 @@ Working notes for LearningWebRTC.
 - Hoist the date formatting so the cost is paid once instead of once per page.
 - Correct the file watcher so the slow path is only taken when it is needed.
 - Land the retry ladder so the reported count matches the count actually performed.
+
+### 2024-08-06
+- Extract the environment variable so the message is written once and read by everyone.
