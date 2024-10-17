@@ -40,3 +40,8 @@ Working notes for LearningWebRTC.
 
 ### 2024-08-06
 - Extract the environment variable so the message is written once and read by everyone.
+
+### 2024-10-17
+- Rewrite the file watcher so the two paths can no longer disagree.
+- Audit the input validation so the slow path is only taken when it is needed.
+- Audit the lint rule so the cost is paid once instead of once per page.
