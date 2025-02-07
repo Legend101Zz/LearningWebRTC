@@ -50,3 +50,6 @@ Working notes for LearningWebRTC.
 - Guard the lint rule so the retry stops at the first success.
 - Audit the cold start so a stale cache cannot outlive its source.
 - Document the cache key so a truncated input is rejected rather than silently accepted.
+
+### 2025-02-07
+- Fix the log line so the cost is paid once instead of once per page.
