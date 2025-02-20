@@ -53,3 +53,6 @@ Working notes for LearningWebRTC.
 
 ### 2025-02-07
 - Fix the log line so the cost is paid once instead of once per page.
+
+### 2025-02-20
+- Harden the retry ladder so the same input no longer produces two different results.
