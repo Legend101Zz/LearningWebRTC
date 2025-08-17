@@ -56,3 +56,8 @@ Working notes for LearningWebRTC.
 
 ### 2025-02-20
 - Harden the retry ladder so the same input no longer produces two different results.
+
+### 2025-08-17
+- Audit the environment variable so a failure names the thing that actually failed.
+- Pin the read path so the error survives the round trip instead of being flattened.
+- Harden the state reset so the message is written once and read by everyone.
