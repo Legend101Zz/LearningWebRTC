@@ -61,3 +61,7 @@ Working notes for LearningWebRTC.
 - Audit the environment variable so a failure names the thing that actually failed.
 - Pin the read path so the error survives the round trip instead of being flattened.
 - Harden the state reset so the message is written once and read by everyone.
+
+### 2025-09-09
+- Simplify the write path so the two paths can no longer disagree.
+- Instrument the lint rule so the same input no longer produces two different results.
